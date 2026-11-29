@@ -1,48 +1,48 @@
 {
   "version": 2,
   "source": "local-session-logs",
-  "generated_at": "2026-11-27T02:01:12.554037+00:00",
+  "generated_at": "2026-11-29T08:06:06.946352+00:00",
   "start": "2026-11-01T00:00:00+00:00",
-  "end": "2026-11-27T02:01:12.554037+00:00",
+  "end": "2026-11-29T08:06:06.946352+00:00",
   "rows": [
     {
       "agent": "codex",
       "provider": "openai",
       "model": "gpt-6-luna",
-      "input_tokens": 1947313,
-      "output_tokens": 320554,
-      "cache_read_tokens": 46225920,
+      "input_tokens": 933692,
+      "output_tokens": 177824,
+      "cache_read_tokens": 16895872,
       "cache_write_tokens": 0,
-      "responses": 447,
+      "responses": 223,
       "cost_responses": 0,
       "cost_usd": null,
-      "sessions": 13
+      "sessions": 7
     },
     {
       "agent": "codex",
       "provider": "openai",
       "model": "gpt-6.2-sol",
-      "input_tokens": 3376217,
-      "output_tokens": 268684,
-      "cache_read_tokens": 135934208,
+      "input_tokens": 1871947,
+      "output_tokens": 195967,
+      "cache_read_tokens": 95817728,
       "cache_write_tokens": 0,
-      "responses": 1063,
+      "responses": 859,
       "cost_responses": 0,
       "cost_usd": null,
-      "sessions": 16
+      "sessions": 14
     },
     {
       "agent": "pi",
       "provider": "openai-codex",
       "model": "gpt-6-luna",
-      "input_tokens": 143500593,
-      "output_tokens": 26145377,
-      "cache_read_tokens": 5377024512,
+      "input_tokens": 144640319,
+      "output_tokens": 26344561,
+      "cache_read_tokens": 5411484032,
       "cache_write_tokens": 0,
-      "responses": 45960,
-      "cost_responses": 45960,
-      "cost_usd": 81.19299292,
-      "sessions": 565
+      "responses": 46547,
+      "cost_responses": 46547,
+      "cost_usd": 81.75115272000001,
+      "sessions": 580
     },
     {
       "agent": "pi",
@@ -61,13 +61,13 @@
       "agent": "pi",
       "provider": "openai-codex",
       "model": "gpt-6.2-sol",
-      "input_tokens": 9721043,
-      "output_tokens": 365415,
-      "cache_read_tokens": 270042624,
+      "input_tokens": 10121099,
+      "output_tokens": 384725,
+      "cache_read_tokens": 301681280,
       "cache_write_tokens": 0,
-      "responses": 2187,
-      "cost_responses": 2187,
-      "cost_usd": 50.1004984,
+      "responses": 2316,
+      "cost_responses": 2316,
+      "cost_usd": 54.968323600000005,
       "sessions": 14
     },
     {
@@ -97,5 +97,5 @@
       "sessions": 6
     }
   ],
-  "github_commits": 276
+  "github_commits": 279
 }
