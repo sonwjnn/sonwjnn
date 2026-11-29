@@ -33,7 +33,7 @@ Full Stack Developer with experience building web applications with React/Next.j
 🤖 **AI Coding This Month**
 
 ```text
-Lines changed: 60,705
+Lines changed: 60,762
 Commits: 279
 
 Total: 7.27B tokens · $202.53
@@ -58,18 +58,19 @@ gpt-6-luna [opencode-go] [pi]            1.59M  ░░░░░░░░░░�
 Time Zone: Asia/Saigon
 
 Programming Languages:
-Typescript               32 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░  28.39 %
-Unknown                  25 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░  21.85 %
-Markdown                 23 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░  20.20 %
-TSX                      20 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░  17.64 %
-TOML                     3 hrs 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   3.03 %
+Typescript               32 hrs 39 mins       ███████░░░░░░░░░░░░░░░░░░  28.30 %
+Unknown                  25 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░  21.95 %
+Markdown                 23 hrs 19 mins       █████░░░░░░░░░░░░░░░░░░░░  20.21 %
+TSX                      20 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░  17.58 %
+TOML                     3 hrs 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   3.08 %
 
 Editors:
-Orca                     112 hrs 19 mins      ████████████████████████░  97.64 %
-Codex-vscode             2 hrs 43 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   2.36 %
+Orca                     112 hrs 32 mins      ████████████████████████░  97.52 %
+Codex-vscode             2 hrs 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   2.42 %
+Opencode-cli             0 hrs 4 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.06 %
 
 Operating System:
-Macos                    115 hrs 2 mins       █████████████████████████ 100.00 %
+Macos                    115 hrs 24 mins      █████████████████████████ 100.00 %
 ```
 
 💻 **I Mostly Code in TypeScript** 
@@ -87,7 +88,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
- Last Updated on 29/11/2026 08:06:17 UTC
+ Last Updated on 29/11/2026 08:25:45 UTC
 
 ### Get in touch
 
