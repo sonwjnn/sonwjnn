@@ -1,36 +1,36 @@
 {
   "version": 2,
   "source": "local-session-logs",
-  "generated_at": "2026-12-03T03:26:34.597254+00:00",
+  "generated_at": "2026-12-06T05:01:32.979202+00:00",
   "start": "2026-12-01T00:00:00+00:00",
-  "end": "2026-12-03T03:26:34.597254+00:00",
+  "end": "2026-12-06T05:01:32.979202+00:00",
   "rows": [
     {
       "agent": "pi",
       "provider": "openai-codex",
       "model": "gpt-6-luna",
-      "input_tokens": 215150,
-      "output_tokens": 10027,
-      "cache_read_tokens": 1794560,
+      "input_tokens": 1741495,
+      "output_tokens": 167724,
+      "cache_read_tokens": 40283008,
       "cache_write_tokens": 0,
-      "responses": 40,
-      "cost_responses": 40,
-      "cost_usd": 0.0444741,
-      "sessions": 4
+      "responses": 674,
+      "cost_responses": 674,
+      "cost_usd": 0.66084158,
+      "sessions": 25
     },
     {
       "agent": "pi",
       "provider": "openai-codex",
       "model": "gpt-6.1-sol",
-      "input_tokens": 924689,
-      "output_tokens": 77912,
-      "cache_read_tokens": 70581248,
+      "input_tokens": 1835912,
+      "output_tokens": 227858,
+      "cache_read_tokens": 153180672,
       "cache_write_tokens": 0,
-      "responses": 395,
-      "cost_responses": 395,
-      "cost_usd": 10.494127200000001,
-      "sessions": 2
+      "responses": 993,
+      "cost_responses": 993,
+      "cost_usd": 26.30311,
+      "sessions": 7
     }
   ],
-  "github_commits": 2
+  "github_commits": 10
 }
