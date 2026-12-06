@@ -33,7 +33,7 @@ Full Stack Developer with experience building web applications with React/Next.j
 🤖 **AI Coding This Month**
 
 ```text
-Lines changed: 2,613
+Lines changed: 3,339
 Commits: 10
 
 Total: 197.44M tokens · $26.96
@@ -47,49 +47,26 @@ gpt-6-luna [openai] [pi]        42.19M  ███░░░░░░░░░░�
 <!--END_SECTION:ai-providers-->
 
 <!--START_SECTION:waka-->
-**I'm an Early 🐤** 
+📊 **This Month I Spent My Time On**
 
 ```text
-🌞 Morning                11084 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
-🌆 Daytime                37661 commits       ███████████░░░░░░░░░░░░░░   44.59 % 
-🌃 Evening                26202 commits       ████████░░░░░░░░░░░░░░░░░   31.02 % 
-🌙 Night                  9516 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-```
-📅 **I'm Most Productive on Sunday** 
+Time Zone: Asia/Saigon
 
-```text
-Monday                   12759 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
-Tuesday                  12046 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
-Wednesday                10596 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-Thursday                 11075 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
-Friday                   12516 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.82 % 
-Saturday                 10905 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
-Sunday                   14566 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-```
+Programming Languages:
+Unknown                  8 hrs 14 mins        ███████████████░░░░░░░░░░  58.76 %
+TSX                      2 hrs 20 mins        ████░░░░░░░░░░░░░░░░░░░░░  16.61 %
+Typescript               1 hrs 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░  12.77 %
+Markdown                 1 hrs 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   9.58 %
+Html                     0 hrs 10 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   1.25 %
 
+Editors:
+Orca                     14 hrs 1 mins        █████████████████████████ 100.00 %
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Saigon
-
-💬 Programming Languages: 
-Unknown                  12 hrs 1 mins       ██████████████░░░░░░░░░░░   55.28 % 
-TSX                      3 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
-Markdown                 3 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-Typescript               2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
-Html                     0 hrs 11 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
-
-🔥 Editors: 
-Orca                     20 hrs 38 mins      ████████████████████████░   94.91 % 
-Opencode-cli             1 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
-Codex-vscode             0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-
-💻 Operating System: 
-Macos                    21 hrs 45 mins      █████████████████████████   100.00 % 
+Operating System:
+Macos                    14 hrs 1 mins        █████████████████████████ 100.00 %
 ```
 
-**I Mostly Code in TypeScript** 
+💻 **I Mostly Code in TypeScript** 
 
 ```text
 TypeScript               66 repos            ███████████████████░░░░░░   75.86 % 
@@ -104,7 +81,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
- Last Updated on 06/12/2026 05:01:42 UTC
+ Last Updated on 06/12/2026 05:24:09 UTC
 
 ### Get in touch
 
