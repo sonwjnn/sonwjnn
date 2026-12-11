@@ -48,48 +48,27 @@ gpt-6.1-sol [openai] [codex]    15.11M  █░░░░░░░░░░░░�
 <!--END_SECTION:ai-providers-->
 
 <!--START_SECTION:waka-->
-**I'm an Early 🐤** 
+📊 **This Month I Spent My Time On**
 
 ```text
-🌞 Morning                12250 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
-🌆 Daytime                41959 commits       ███████████░░░░░░░░░░░░░░   45.71 % 
-🌃 Evening                27664 commits       ████████░░░░░░░░░░░░░░░░░   30.14 % 
-🌙 Night                  9920 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-```
-📅 **I'm Most Productive on Sunday** 
+Time Zone: Asia/Saigon
 
-```text
-Monday                   14071 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.33 % 
-Tuesday                  13222 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-Wednesday                11862 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-Thursday                 12622 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
-Friday                   13728 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.96 % 
-Saturday                 11358 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
-Sunday                   14930 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.26 % 
-```
+Programming Languages:
+Unknown                  10 hrs 33 mins       ████████████░░░░░░░░░░░░░  47.77 %
+Typescript               4 hrs 35 mins        █████░░░░░░░░░░░░░░░░░░░░  20.72 %
+TSX                      2 hrs 54 mins        ███░░░░░░░░░░░░░░░░░░░░░░  13.16 %
+Markdown                 2 hrs 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░  12.91 %
+Json                     0 hrs 16 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   1.18 %
 
+Editors:
+Orca                     21 hrs 55 mins       █████████████████████████  99.19 %
+Codex-vscode             0 hrs 11 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   0.81 %
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Saigon
-
-💬 Programming Languages: 
-Typescript               3 hrs 10 mins       ████████░░░░░░░░░░░░░░░░░   32.93 % 
-Unknown                  2 hrs 47 mins       ███████░░░░░░░░░░░░░░░░░░   28.97 % 
-Markdown                 2 hrs 5 mins        █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
-TSX                      0 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
-Json                     0 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
-
-🔥 Editors: 
-Orca                     9 hrs 26 mins       █████████████████████████   98.15 % 
-Codex-vscode             0 hrs 11 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
-
-💻 Operating System: 
-Macos                    9 hrs 37 mins       █████████████████████████   100.00 % 
+Operating System:
+Macos                    22 hrs 6 mins        █████████████████████████ 100.00 %
 ```
 
-**I Mostly Code in TypeScript** 
+💻 **I Mostly Code in TypeScript** 
 
 ```text
 TypeScript               66 repos            ███████████████████░░░░░░   75.86 % 
@@ -104,7 +83,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
- Last Updated on 11/12/2026 07:09:51 UTC
+ Last Updated on 11/12/2026 15:24:48 UTC
 
 ### Get in touch
 
