@@ -1,49 +1,62 @@
 {
   "version": 2,
   "source": "local-session-logs",
-  "generated_at": "2026-12-11T06:45:27.588634+00:00",
+  "generated_at": "2026-12-15T03:15:56.176738+00:00",
   "start": "2026-12-01T00:00:00+00:00",
-  "end": "2026-12-11T06:45:27.588634+00:00",
+  "end": "2026-12-15T03:15:56.176738+00:00",
   "rows": [
     {
       "agent": "codex",
       "provider": "openai",
       "model": "gpt-6.1-sol",
-      "input_tokens": 469799,
-      "output_tokens": 38728,
-      "cache_read_tokens": 14599296,
+      "input_tokens": 1004548,
+      "output_tokens": 52002,
+      "cache_read_tokens": 25759616,
       "cache_write_tokens": 0,
-      "responses": 153,
+      "responses": 246,
       "cost_responses": 0,
       "cost_usd": null,
-      "sessions": 3
+      "sessions": 5
+    },
+    {
+      "agent": "codex",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "input_tokens": 246203,
+      "output_tokens": 2437,
+      "cache_read_tokens": 2122240,
+      "cache_write_tokens": 0,
+      "responses": 20,
+      "cost_responses": 0,
+      "cost_usd": null,
+      "sessions": 1
     },
     {
       "agent": "pi",
       "provider": "openai-codex",
       "model": "gpt-6-luna",
-      "input_tokens": 3839669,
-      "output_tokens": 319102,
-      "cache_read_tokens": 81657472,
+      "input_tokens": 4129203,
+      "output_tokens": 337447,
+      "cache_read_tokens": 87149226,
       "cache_write_tokens": 0,
-      "responses": 1045,
-      "cost_responses": 1045,
-      "cost_usd": 1.36009262,
-      "sessions": 35
+      "responses": 1141,
+      "cost_responses": 1141,
+      "cost_usd": 1.45313606,
+      "sessions": 38
     },
     {
       "agent": "pi",
       "provider": "openai-codex",
       "model": "gpt-6.1-sol",
-      "input_tokens": 3436357,
-      "output_tokens": 700891,
-      "cache_read_tokens": 284638592,
+      "input_tokens": 3523320,
+      "output_tokens": 704325,
+      "cache_read_tokens": 286674944,
       "cache_write_tokens": 0,
-      "responses": 1506,
-      "cost_responses": 1506,
-      "cost_usd": 59.464209000000004,
-      "sessions": 8
+      "responses": 1532,
+      "cost_responses": 1532,
+      "cost_usd": 59.8761102,
+      "sessions": 9
     }
   ],
-  "github_commits": 18
+  "github_commits": 20
 }
