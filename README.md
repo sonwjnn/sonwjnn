@@ -33,7 +33,7 @@ Full Stack Developer with experience building web applications with React/Next.j
 🤖 **AI Coding This Month**
 
 ```text
-Lines changed: 4,897
+Lines changed: 7,147
 Commits: 20
 
 Total: 411.71M tokens · $61.33
@@ -49,48 +49,27 @@ gpt-6.2-sol [openai] [codex]     2.37M  ░░░░░░░░░░░░░�
 <!--END_SECTION:ai-providers-->
 
 <!--START_SECTION:waka-->
-**I'm an Early 🐤** 
+📊 **This Month I Spent My Time On**
 
 ```text
-🌞 Morning                10574 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
-🌆 Daytime                36059 commits       ███████████░░░░░░░░░░░░░░   43.83 % 
-🌃 Evening                26011 commits       ████████░░░░░░░░░░░░░░░░░   31.61 % 
-🌙 Night                  9632 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
-```
-📅 **I'm Most Productive on Sunday** 
+Time Zone: Asia/Saigon
 
-```text
-Monday                   12313 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
-Tuesday                  11594 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-Wednesday                9726 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-Thursday                 10324 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-Friday                   12256 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
-Saturday                 11133 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
-Sunday                   14930 commits       █████░░░░░░░░░░░░░░░░░░░░   18.15 % 
-```
+Programming Languages:
+Unknown                  14 hrs 34 mins       █████████████░░░░░░░░░░░░  51.88 %
+Typescript               6 hrs 9 mins         █████░░░░░░░░░░░░░░░░░░░░  21.88 %
+Markdown                 3 hrs 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░  11.56 %
+TSX                      3 hrs 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░  10.83 %
+Json                     0 hrs 19 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   1.11 %
 
+Editors:
+Orca                     27 hrs 32 mins       █████████████████████████  98.02 %
+Claude                   0 hrs 33 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   1.98 %
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Saigon
-
-💬 Programming Languages: 
-Unknown                  5 hrs 10 mins       ████████████░░░░░░░░░░░░░   48.67 % 
-Typescript               3 hrs 21 mins       ████████░░░░░░░░░░░░░░░░░   31.52 % 
-Markdown                 1 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-TSX                      0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
-Json                     0 hrs 10 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.54 % 
-
-🔥 Editors: 
-Orca                     10 hrs 3 mins       ████████████████████████░   94.75 % 
-Claude                   0 hrs 33 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
-
-💻 Operating System: 
-Macos                    10 hrs 37 mins      █████████████████████████   100.00 % 
+Operating System:
+Macos                    28 hrs 6 mins        █████████████████████████ 100.00 %
 ```
 
-**I Mostly Code in TypeScript** 
+💻 **I Mostly Code in TypeScript** 
 
 ```text
 TypeScript               66 repos            ███████████████████░░░░░░   75.86 % 
@@ -105,7 +84,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
- Last Updated on 15/12/2026 03:42:31 UTC
+ Last Updated on 15/12/2026 19:53:48 UTC
 
 ### Get in touch
 
