@@ -50,28 +50,49 @@ gpt-6.2-sol [openai] [codex]         3.42M  ░░░░░░░░░░░░
 <!--END_SECTION:ai-providers-->
 
 <!--START_SECTION:waka-->
-📊 **This Month I Spent My Time On**
+**I'm an Early 🐤** 
 
 ```text
-Time Zone: Asia/Saigon
+🌞 Morning                10928 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
+🌆 Daytime                37311 commits       ███████████░░░░░░░░░░░░░░   44.15 % 
+🌃 Evening                26510 commits       ████████░░░░░░░░░░░░░░░░░   31.37 % 
+🌙 Night                  9770 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+```
+📅 **I'm Most Productive on Sunday** 
 
-Programming Languages:
-Unknown                  15 hrs 26 mins       █████████████░░░░░░░░░░░░  51.67 %
-Typescript               6 hrs 38 mins        ██████░░░░░░░░░░░░░░░░░░░  22.21 %
-Markdown                 3 hrs 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░  10.89 %
-TSX                      3 hrs 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░  10.87 %
-Json                     0 hrs 21 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   1.20 %
-
-Editors:
-Orca                     28 hrs 34 mins       ████████████████████████░  95.63 %
-Claude                   1 hrs 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   4.34 %
-Codex-vscode             0 hrs 1 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.03 %
-
-Operating System:
-Macos                    29 hrs 52 mins       █████████████████████████ 100.00 %
+```text
+Monday                   12691 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
+Tuesday                  11955 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+Wednesday                10147 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
+Thursday                 10765 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
+Friday                   12620 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
+Saturday                 11272 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+Sunday                   15069 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
 ```
 
-💻 **I Mostly Code in TypeScript** 
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Saigon
+
+💬 Programming Languages: 
+Unknown                  5 hrs 22 mins       ███████████████░░░░░░░░░░   59.10 % 
+Typescript               2 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   22.75 % 
+Markdown                 0 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+TSX                      0 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
+TOML                     0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+
+🔥 Editors: 
+Orca                     7 hrs 35 mins       █████████████████████░░░░   83.65 % 
+Claude                   1 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Codex-vscode             0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+
+💻 Operating System: 
+Macos                    9 hrs 4 mins        █████████████████████████   100.00 % 
+```
+
+**I Mostly Code in TypeScript** 
 
 ```text
 TypeScript               66 repos            ███████████████████░░░░░░   75.86 % 
