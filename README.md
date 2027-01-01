@@ -33,7 +33,6 @@ Full Stack Developer with experience building web applications with React/Next.j
 🤖 **AI Coding This Month**
 
 ```text
-Lines changed: 10,279
 Commits: 51
 
 Total: 701.80M tokens · $67.76
@@ -50,48 +49,22 @@ gpt-6.2-sol [openai] [codex]         2.66M  ░░░░░░░░░░░░
 <!--END_SECTION:ai-providers-->
 
 <!--START_SECTION:waka-->
-**I'm an Early 🐤** 
+📊 **This Month I Spent My Time On**
 
 ```text
-🌞 Morning                27305 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
-🌆 Daytime                87661 commits       ████████████░░░░░░░░░░░░░   47.18 % 
-🌃 Evening                54642 commits       ███████░░░░░░░░░░░░░░░░░░   29.41 % 
-🌙 Night                  16194 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
-```
-📅 **I'm Most Productive on Wednesday** 
+Time Zone: Asia/Saigon
 
-```text
-Monday                   29044 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
-Tuesday                  28401 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.29 % 
-Wednesday                30534 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
-Thursday                 29828 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Friday                   27471 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
-Saturday                 16833 commits       ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
-Sunday                   23691 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+Programming Languages:
+No activity this month.
+
+Editors:
+No activity this month.
+
+Operating System:
+No activity this month.
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Saigon
-
-💬 Programming Languages: 
-Unknown                  1 hrs 54 mins       █████████████░░░░░░░░░░░░   50.57 % 
-Typescript               1 hrs 33 mins       ██████████░░░░░░░░░░░░░░░   41.21 % 
-Bash                     0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
-Markdown                 0 hrs 4 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
-TSX                      0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
-
-🔥 Editors: 
-Orca                     2 hrs 14 mins       ███████████████░░░░░░░░░░   59.52 % 
-Claude                   1 hrs 31 mins       ██████████░░░░░░░░░░░░░░░   40.48 % 
-
-💻 Operating System: 
-Macos                    3 hrs 46 mins       █████████████████████████   100.00 % 
-```
-
-**I Mostly Code in TypeScript** 
+💻 **I Mostly Code in TypeScript** 
 
 ```text
 TypeScript               66 repos            ███████████████████░░░░░░   75.86 % 
@@ -106,7 +79,7 @@ PHP                      1 repo              ░░░░░░░░░░░�
 
 <!--END_SECTION:waka-->
 
- Last Updated on 31/12/2026 06:53:05 UTC
+ Last Updated on 01/01/2027 07:19:22 UTC
 
 ### Get in touch
 
